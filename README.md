@@ -4,8 +4,8 @@
 
 **Gameplay Systems · XR Interaction · Digital Media Technology**
 
-[![Live Portfolio](https://img.shields.io/badge/Live_Portfolio-qjh123123.github.io-f5a623?style=for-the-badge&logo=vercel&logoColor=black)](https://qjh123123.github.io/)
-[![Email](https://img.shields.io/badge/Email-qianjiahao0822%40163.com-0ea5e9?style=for-the-badge&logo=mail.ru&logoColor=white)](mailto:qianjiahao0822@163.com)
+[![Live Portfolio](https://img.shields.io/badge/Live_Portfolio-qjh123123.github.io-2596c6?style=for-the-badge&logo=vercel&logoColor=white)](https://qjh123123.github.io/)
+[![Email](https://img.shields.io/badge/Email-qianjiahao0822%40163.com-0b111b?style=for-the-badge&logo=mail.ru&logoColor=white)](mailto:qianjiahao0822@163.com)
 
 B.Eng. in Digital Media Technology (Honours) · Xiamen University Malaysia (GPA 3.43/4.0)  
 Selected Participant, *RenDify: DMT Student Showcase 2025* · MCM Meritorious Winner
@@ -14,9 +14,9 @@ Selected Participant, *RenDify: DMT Student Showcase 2025* · MCM Meritorious Wi
 
 ---
 
-### Interactive Portfolio & Live Mechanics Sandbox
+### Interactive Portfolio
 
-Explore my full portfolio website at **[qjh123123.github.io](https://qjh123123.github.io/)** — featuring a real-time **Three.js 3D viewport**, **CMU ETC / NTU GDAT admissions lens**, full **EN / 中文** toggle, and a **Playable Engineering Sandbox** simulating three real technical challenges I solved in Unity.
+Explore my full portfolio website at **[qjh123123.github.io](https://qjh123123.github.io/)** — featuring a real-time sculpted **Three.js 3D hero**, a **Before/After Visual Comparison Inspector**, numbered **Systems & Architecture breakdowns**, and full **EN / 中文** support.
 
 ### Selected Game, XR & 3D Works
 
